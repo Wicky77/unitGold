@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Исправлено: убраны пробелы в ссылке на Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Сайт</title>
+    <link rel="stylesheet" href="sait.css">
+</head>
+<body>
+    <header class="floating-header">
+        <div class="left-section">
+            <img src="logo.png" alt="Logo" class="logo">
+            <span class="logo-text">GoldenScore</span>
+        </div>
+        <div class="nav-buttons">
+            <a href="#" class="nav-button">О нас</a>
+            <a href="#" class="nav-button middle-button">TelegramBot</a>
+            <a href="#" class="nav-button">Поддержка</a>
+        </div>
+        <a href="#" class="exit-button">Выйти</a>
+    </header>
+
+    <div class="sidebar-links">
+        <div class="vertical-bar"></div>
+        <div class="links-column">
+            <a href="#" class="s1-link">Мои транзакции</a>
+            <a href="#" class="side-link">Все категории</a>
+            <a href="#" class="side-link">Периодические транзакции</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <!-- Вкладки -->
+        <div class="tabs">
+            <button class="tab active">Актуальные</button>
+            <button class="tab">По возрастанию</button>
+            <button class="tab">По убыванию</button>
+            <button class="tab">Расходы</button>
+            <button class="tab">Доходы</button>
+            <button class="add-btn">+</button>
+        </div>
+
+        <!-- Таблица данных -->
+        <div class="data-table">
+            <div class="row">
+                <div class="col name">Жизньмарт</div>
+                <div class="col category blue">продукты</div>
+                <div class="col amount red">-2000 ₽</div>
+            </div>
+            <div class="row">
+                <div class="col name">ЯндексПлюс</div>
+                <div class="col category orange">подписки</div>
+                <div class="col amount red">-399 ₽</div>
+            </div>
+            <div class="row">
+                <div class="col name">Стипендия</div>
+                <div class="col category green">пополнения</div>
+                <div class="col amount green">+2507,4 ₽</div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="floating-footer"> 
+        <div class="team-info">
+            <div class="team-title">Наша команда:</div>
+            <div class="team-columns">
+                <div class="team-col">
+                    Богдан Шустик<br>
+                    Киреева Виктория<br>
+                    Клещев Данил
+                </div>
+                <div class="team-col">
+                    Трапп Алиса<br>
+                    Кузнецов Егор
+                </div>
+            </div>
+        </div>
+        <img src="logo.png" alt="Logo" class="footer-logo">
+        <div class="unit">ЮНИТ</div>
+    </footer>
+</body>
+</html>
